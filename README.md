@@ -1,0 +1,2 @@
+# tradingbot
+this is it
